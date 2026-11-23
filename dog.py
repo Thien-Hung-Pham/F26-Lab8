@@ -1,8 +1,8 @@
 # Add comments before you do anything else.
 #--------------------------------
 #!/usr/bin/env python3
-# Author:
-# Date:
+# Author: Thien Hung Pham
+# Date: Nov/25/2026
 # Purpose: class Dog
 #--------------------------------
 
