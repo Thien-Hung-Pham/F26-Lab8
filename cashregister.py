@@ -2,7 +2,7 @@
 
 #!/usr/bin/env python3
 # Author: Thien Hung Pham
-# Date: Nov/25/2026
+# Date: Nov/27/2026
 # Purpose: models the cash register in super markets.
 
 # TO DO 1: Complete the functions below according to given instructions. 
